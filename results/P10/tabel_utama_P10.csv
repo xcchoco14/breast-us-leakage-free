@@ -1,0 +1,8 @@
+model,kelompok,params_M,GMACs,lat_gpu_ms,val_Dice,test_Dice,test_std,test_HD95,bb_Dice,bb_std,bb_HD95,bb_gagal_pct,terpilih_validasi
+UNeXt,rujukan (P6a),1.472,0.562,4.64,74.445,71.411,5.01,46.236,67.241,1.137,49.35,8.053,False
+Rolling-UNet-S,rujukan (P6a),1.783,2.07,6.73,75.465,73.35,4.635,42.446,69.481,1.265,43.632,10.133,False
+U-KAN,"Li dkk., AAAI 2025",6.357,2.647,13.67,78.091,74.483,5.23,37.493,71.043,2.894,41.27,6.596,False
+CMUNeXt,"Tang dkk., ISBI 2024",3.149,7.231,12.19,75.101,73.912,4.778,43.389,69.463,1.027,46.113,9.067,False
+CMUNeXt-S,"Tang dkk., ISBI 2024",0.418,1.012,5.13,72.836,69.948,2.781,55.534,63.083,1.841,53.55,12.8,False
+MK-UNet,"Rahman dkk., ICCVW 2025",0.316,0.278,10.2,80.422,75.21,4.338,34.402,69.113,1.225,39.387,3.147,True
+LV-UNet,"Jiang dkk., BIBM 2024",0.934,0.175,6.43,76.928,75.009,4.237,34.807,68.239,1.159,40.285,5.689,False

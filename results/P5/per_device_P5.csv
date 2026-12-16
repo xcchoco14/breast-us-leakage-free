@@ -1,0 +1,7 @@
+model,Rolling-UNet-S,Rolling-UNet-S,UNeXt,UNeXt
+varian,baseline,terpilih-val,baseline,terpilih-val
+device,,,,
+GE Logiq 5 @10-12MHz,61.89,62.3,48.72,52.6
+GE Logiq 7 @10-14MHz,59.64,59.81,58.85,60.75
+Toshiba Aplio 300 @12-14 MHz,50.89,51.68,49.5,50.66
+U-Systems @10-14MHz,58.37,56.09,50.53,54.47

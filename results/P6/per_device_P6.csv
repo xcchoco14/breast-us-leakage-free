@@ -1,0 +1,7 @@
+model,Rolling-UNet-S,Rolling-UNet-S,Rolling-UNet-S,UNeXt,UNeXt,UNeXt
+config,B,P6a,P6b,B,P6a,P6b
+device,,,,,,
+GE Logiq 5 @10-12MHz,61.89,71.3,66.69,48.72,69.5,71.09
+GE Logiq 7 @10-14MHz,59.64,70.19,64.13,58.85,67.43,68.78
+Toshiba Aplio 300 @12-14 MHz,50.89,54.61,52.94,49.5,53.5,56.55
+U-Systems @10-14MHz,58.37,67.99,68.68,50.53,63.82,72.93

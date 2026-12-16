@@ -1,0 +1,9 @@
+model,set,metrik,delta_rerata,p_wilcoxon_per_seed
+UNeXt,test,dice,-0.411,"[0.0924, 0.5428, 0.2289]"
+UNeXt,test,hd95,-15.657,"[0.0019, 0.1117, 0.0071]"
+UNeXt,bb,dice,2.727,"[0.0, 0.0, 0.0]"
+UNeXt,bb,hd95,-27.714,"[0.0, 0.0, 0.0]"
+Rolling-UNet-S,test,dice,-2.079,"[0.0228, 0.4394, 0.383]"
+Rolling-UNet-S,test,hd95,-3.527,"[0.0871, 0.424, 0.8173]"
+Rolling-UNet-S,bb,dice,0.292,"[0.7899, 0.0955, 0.0]"
+Rolling-UNet-S,bb,hd95,-13.238,"[0.04, 0.0, 0.1738]"

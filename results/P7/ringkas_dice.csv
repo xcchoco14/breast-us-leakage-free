@@ -1,0 +1,11 @@
+set,model,varian,H-DS,H-DSE,P6a
+BUS-BRA (eksternal),Rolling-UNet-S,TTA+PP-massa,69.02,69.63,72.04
+BUS-BRA (eksternal),Rolling-UNet-S,ensemble+TTA+PP-massa,73.5,74.29,74.89
+BUS-BRA (eksternal),Rolling-UNet-S,polos,67.5,68.17,69.48
+BUS-BRA (eksternal),UNeXt,TTA+PP-massa,68.94,70.05,68.07
+BUS-BRA (eksternal),UNeXt,ensemble+TTA+PP-massa,72.43,73.71,71.02
+BUS-BRA (eksternal),UNeXt,polos,67.64,69.24,67.24
+BUSI test,Rolling-UNet-S,TTA+PP-massa,75.26,74.96,74.16
+BUSI test,Rolling-UNet-S,polos,74.85,74.65,73.35
+BUSI test,UNeXt,TTA+PP-massa,71.71,72.99,71.37
+BUSI test,UNeXt,polos,72.14,73.37,71.41

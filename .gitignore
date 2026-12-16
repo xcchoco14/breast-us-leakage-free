@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+*.npz
+*.pt
+*.pth
+code/output/
+code/weights/
+code/zoo/lvunet.py
+code/input/part3*/
+figures/figures*/
+figures/sumber/

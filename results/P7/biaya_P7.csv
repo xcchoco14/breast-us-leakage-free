@@ -1,0 +1,13 @@
+tag,params_latih_M,params_inferensi_M,menit_latih
+H-DSE_rolling_s_s1029,1.784,1.7832,20.2226
+H-DSE_rolling_s_s3407,1.784,1.7832,20.1102
+H-DSE_rolling_s_s41,1.784,1.7832,20.4528
+H-DSE_unext_s1029,1.4746,1.4719,11.9877
+H-DSE_unext_s3407,1.4746,1.4719,12.4054
+H-DSE_unext_s41,1.4746,1.4719,12.1903
+H-DS_rolling_s_s1029,1.7834,1.7832,21.1419
+H-DS_rolling_s_s3407,1.7834,1.7832,19.0835
+H-DS_rolling_s_s41,1.7834,1.7832,22.3939
+H-DS_unext_s1029,1.4722,1.4719,15.6776
+H-DS_unext_s3407,1.4722,1.4719,10.8495
+H-DS_unext_s41,1.4722,1.4719,12.1959

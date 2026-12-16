@@ -1,0 +1,7 @@
+Model,Keputusan,Kandidat,Pilihan validasi,Terbaik di BUSI test,Terbaik di BUS-BRA,Rugi vs terbaik BUS-BRA
+UNeXt,data,"P6a, P6b",P6a,P6a,P6b,1.68
+UNeXt,head,"P6a, H-DS, H-DSE",H-DS,H-DSE,H-DSE,1.6
+UNeXt,neck,"H-DS, N-AG, N-ASPP, N-AGA",N-ASPP,N-ASPP,N-AGA,1.26
+Rolling-UNet-S,data,"P6a, P6b",P6a,P6a,P6a,0.0
+Rolling-UNet-S,head,"P6a, H-DS, H-DSE",H-DSE,H-DS,P6a,1.31
+Rolling-UNet-S,neck,"H-DSE, N-AG, N-ASPP, N-AGA",N-AG,H-DSE,N-AG,0.0

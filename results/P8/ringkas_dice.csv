@@ -1,0 +1,11 @@
+set,model,varian,dasar,N-AG,N-ASPP,N-AGA
+BUSI test,UNeXt,polos,72.14,71.25,74.23,71.98
+BUSI test,UNeXt,TTA+PP-massa,71.71,70.5,74.37,71.19
+BUSI test,Rolling-UNet-S,polos,74.65,74.32,74.12,73.51
+BUSI test,Rolling-UNet-S,TTA+PP-massa,74.96,75.1,75.26,73.49
+BUS-BRA (eksternal),UNeXt,polos,67.64,65.23,66.88,68.14
+BUS-BRA (eksternal),UNeXt,TTA+PP-massa,68.94,65.8,67.65,68.64
+BUS-BRA (eksternal),UNeXt,ensemble+TTA+PP-massa,72.48,70.86,71.24,72.27
+BUS-BRA (eksternal),Rolling-UNet-S,polos,68.17,69.62,67.54,68.89
+BUS-BRA (eksternal),Rolling-UNet-S,TTA+PP-massa,69.62,70.86,68.46,69.85
+BUS-BRA (eksternal),Rolling-UNet-S,ensemble+TTA+PP-massa,74.29,74.91,72.09,75.14

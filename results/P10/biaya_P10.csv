@@ -1,0 +1,8 @@
+model,key,params_M,GMACs,lat_gpu_ms,lat_cpu_ms
+UNeXt,unext,1.4719,0.562,4.64,29.5
+Rolling-UNet-S,rolling_s,1.7832,2.07,6.73,57.6
+U-KAN,ukan,6.3567,2.647,13.67,155.2
+CMUNeXt,cmunext,3.1492,7.231,12.19,214.4
+CMUNeXt-S,cmunext_s,0.4175,1.012,5.13,70.9
+MK-UNet,mkunet,0.3156,0.278,10.2,64.0
+LV-UNet,lvunet,0.9345,0.175,6.43,28.9

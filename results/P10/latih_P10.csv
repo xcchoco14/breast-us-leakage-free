@@ -1,0 +1,16 @@
+tag,params_M,best_epoch,val_dice,menit_latih,amp
+Z-ukan_s41,6.357,60,72.19,53.461,True
+Z-ukan_s1029,6.357,140,81.797,54.287,True
+Z-ukan_s3407,6.357,209,80.285,54.197,True
+Z-cmunext_s41,3.149,115,71.94,40.992,True
+Z-cmunext_s1029,3.149,143,78.439,41.702,True
+Z-cmunext_s3407,3.149,377,74.924,41.616,True
+Z-cmunext_s_s41,0.418,244,72.122,21.256,True
+Z-cmunext_s_s1029,0.418,170,76.085,21.623,True
+Z-cmunext_s_s3407,0.418,254,70.301,21.598,True
+Z-mkunet_s41,0.316,98,76.406,19.838,True
+Z-mkunet_s1029,0.316,101,83.306,19.522,True
+Z-mkunet_s3407,0.316,94,81.555,19.475,True
+Z-lvunet_s41,0.935,133,74.042,11.872,True
+Z-lvunet_s1029,0.935,125,79.319,11.888,True
+Z-lvunet_s3407,0.935,134,77.422,12.031,True
